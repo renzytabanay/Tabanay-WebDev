@@ -1,0 +1,422 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+
+
+body {
+  font-family: Courier New, monospace;
+  margin: auto;
+  padding-bottom: 0px;
+  background: #f2f4f7;
+  color: #333;
+  max-width: 900px;
+}
+
+body {
+  max-width: 900px;
+  margin: auto;
+
+}
+
+header{
+  background: #ffc0cb;
+  padding: 15px;
+  text-align: center;
+  color: #000000;
+  font-family: Courier New, monospace;
+}
+
+nav {
+  flex-wrap: wrap;
+  background: #1f1f1f;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a{
+  color: #ffc0cb;
+  margin: 0;
+  text-decoration: none;
+  margin: 10 15px;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+nav a:hover{
+  color: white;
+}
+
+footer{
+  background: #000000;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  width: 100%;
+  font-size: 14px;
+  position: relative;
+  
+}
+
+section {
+  width: 90%;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 900px;
+  
+}
+
+.body-section h2{
+  font-family: Brush Script MT, Cursive;
+}
+
+.portrait-img {
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 999px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+
+/*FOR SKILLS*/
+.main {
+    margin-top: 0;
+}
+
+.main h3 {
+    margin-bottom: 5px;
+    margin-left: 0;
+    text-align: center;
+}
+
+.contain{
+    width: 90%;
+    background-color: #d1e0e0;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    
+}
+.skills{
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.html{
+    width: 90%;
+    background-color: #4CAF50;
+}
+
+.css{
+    width: 75%;
+    background-color: #5b52cd;
+}
+
+.java{
+    width: 65%;
+    background-color: #282732;
+}
+
+/* FOR CONTACT*/
+
+.contact-info-icon {
+  height: 60px;
+  width: 60px;
+  background-color: #FFF0F5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px auto;
+  font-size: 20px;
+}
+
+.contact-info-icon {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.contact-info-content {
+  margin-left: 20px;
+}
+
+.container {
+  text-align: center;
+}
+
+.container h2, .contact-form h2  {
+   font-family: Brush Script MT, Cursive;
+   font-size: 30px;
+}
+
+.contact-form {
+   width: 100%;
+   max-width: 400px;
+   margin: 0 auto;
+   display: flex;
+   flex-direction: column;
+   gap: 12px;
+
+}
+
+.contact-form input,
+.contact-form textarea {
+   width: 100%;
+   font-size: 16px;
+   padding: 10px;
+   box-sizing: border-box;
+}
+
+.contact-form textarea {
+   height: 120px;
+   resize: none;
+}
+
+.contact-form button {
+   padding: 8px 20px;
+   cursor: pointer;
+}
+
+.contact-info {
+   margin-bottom: 40px;
+   width: 100%;
+}
+
+.contact-form {
+   width: 90%;
+}
+  
+
+section.body-contact {
+  max-width: 600px;
+  width: 90%;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  
+}
+
+/* FOR LESSON */
+
+.card-list .card-item {
+ list-style: none;
+width: 500px;
+  display: flex;
+  justify-content: center;
+}
+
+
+body.lesson-class {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Courier New, monospace;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(#f2f4f7);
+}
+
+.card-wrapper {
+  max-width: 1100px;
+  margin: 0 60px 35px;
+  padding: 20px 10px;
+  overflow: hidden;
+}
+
+.card-list .card-item .card-link {
+  user-select: none;
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  display: block;
+  padding: 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease;
+}
+
+.card-list .card-item .card-link:hover {
+  border-color: #000000;
+}
+
+.card-list .card-link .badge {
+  color: #000;
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 16px 0 18px;
+  background: #fff;
+  width: fit-content;
+  border-radius: 50px;
+}
+
+.card-list .card-link .badge.industry {
+  color: #B22485;
+  background: #F7DFF5;
+
+}
+
+.card-list .card-link .badge.science {
+  color: #B22485;
+  background: #F7DFF5;
+
+}
+
+.card-list .card-link .badge.system {
+  color: #B22485;
+  background: #F7DFF5;
+
+}
+
+.card-list .card-link .badge.binary {
+  color: #B22485;
+  background: #F7DFF5;
+
+}
+
+.card-list .card-link .badge.logic {
+  color: #B22485;
+  background: #F7DFF5;
+
+}
+
+.card-list .card-link .badge.media {
+  color: #B22485;
+  background: #F7DFF5;
+  font-size: 14px;
+
+}
+
+.card-list .card-link .badge.internet {
+  color: #B22485;
+  background: #F7DFF5;
+
+}
+
+.card-list .card-link .badge.ethics {
+  color: #B22485;
+  background: #F7DFF5;
+  font-size: 14.9px;
+
+}
+
+
+
+.card-list .card-link .card-title {
+  font-size: 1.19rem;
+  color: #000;
+  font-weight: 600;
+}
+
+.card-list .card-link .card-button {
+  width: 35px;
+  height: 35px;
+  color: #000000;
+  border-radius: 50%;
+  margin: 30px 0 5px;
+  background: none;
+  cursor: pointer;
+  border: 2px solid #ffc0cb;
+  transform: rotate(-45deg);
+  transition: 0.4s ease;
+}
+
+.card-list .card-link:hover .card-button {
+  color: #fff;
+  background: #000000;
+  
+}
+
+.card-wrapper .swiper-pagination-bullet {
+  height: 13px;
+  width: 13px;
+  opacity: 0.5;
+  background: #5372F0;
+}
+.card-wrapper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+.card-wrapper .swiper-slide-button {
+  color: #5372F0;
+  margin-top: -35px;
+}
+
+@media (max-width: 768px) {
+  .card-wrapper {
+    margin: 0 10px 25px;
+  }
+  .card-wrapper .swiper-slide-button {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    nav a {
+        display: block;
+        width: 200px;
+        text-align: center;
+    }
+
+    body {
+        padding: 0 1rem;
+        margin: 2rem auto;
+    }
+
+    .body-contact {
+        padding: 1.5rem;
+    }
+
+    .submit-btn {
+        width: 100%;
+        align-self: stretch;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .gmail-display {
+        font-size: 1rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        padding: 0.8rem;
+    }
+}
